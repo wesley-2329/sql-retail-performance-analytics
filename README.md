@@ -103,7 +103,8 @@ sql-retail-performance-analytics/
 ├── scripts/run_all.sh         runs all analysis scripts
 ├── docker-compose.yml         PostgreSQL 16
 ├── .env.example
-└── LICENSE                    MIT (code) + note on data licence
+├── LICENSE                    MIT (code)
+└── NOTICE.md                  data licence notice
 ```
 
 ## Acknowledgements
