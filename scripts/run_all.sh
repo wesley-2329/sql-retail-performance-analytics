@@ -7,6 +7,13 @@ cd "$(dirname "$0")/.."
 CONTAINER=retail-analytics-db
 mkdir -p results
 
+if ! docker info >/dev/null 2>&1; then
+  echo "Docker is not running. Start Docker Desktop, wait for it to finish starting, then run this again."; exit 1
+fi
+if [ "$(docker inspect -f '{{.State.Running}}' "$CONTAINER" 2>/dev/null)" != "true" ]; then
+  echo "The database container is not running. Start it with:  docker compose up -d"; exit 1
+fi
+
 echo "Waiting for the database ..."
 # Check over TCP (127.0.0.1): during the first-start data load Postgres only listens on a local
 # socket, so this succeeds only once loading has finished and the real server is up.
