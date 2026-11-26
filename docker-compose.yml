@@ -1,0 +1,24 @@
+# PostgreSQL 16 for local analysis. Runs natively on Apple Silicon and Intel Macs.
+# First start: creates the schema and loads ./data automatically (sql/setup/*.sql).
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: retail-analytics-db
+    environment:
+      POSTGRES_DB: retail_analytics
+      POSTGRES_USER: analyst
+      # Local-only default for a throwaway container. Override it in a .env file if you like.
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-analyst}
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./data:/data:ro
+      - ./sql/setup:/docker-entrypoint-initdb.d:ro
+      - ./sql:/sql:ro
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U analyst -d retail_analytics"]
+      interval: 3s
+      retries: 20
+volumes:
+  pgdata:

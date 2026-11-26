@@ -1,0 +1,28 @@
+CREATE SCHEMA
+CREATE VIEW
+CREATE VIEW
+ customer_segment | customers |   revenue   | revenue_share_pct 
+------------------+-----------+-------------+-------------------
+ New              |     14827 | 11792267.00 |              40.2
+ VIP              |      1619 | 10562001.00 |              36.0
+ Regular          |      2038 |  7001982.00 |              23.9
+(3 rows)
+
+ performance_tier | products |   revenue   
+------------------+----------+-------------
+ Star             |       16 | 16857419.00
+ Strong           |       37 |  9852430.00
+ Moderate         |       71 |  2610691.00
+ Tail             |        6 |    35710.00
+ Never sold       |      165 |           0
+(5 rows)
+
+ customer_key | customer_number |   customer_name   | country | gender | age | orders | revenue  | units | first_order | last_order | days_since_last_order | avg_order_value | customer_segment 
+--------------+-----------------+-------------------+---------+--------+-----+--------+----------+-------+-------------+------------+-----------------------+-----------------+------------------
+         1133 | AW00012132      | Kaitlyn Henderson | France  | Female |  52 |      5 | 13294.00 |    14 | 2011-01-30  | 2013-10-17 |                   103 |         2658.80 | VIP
+         1302 | AW00012301      | Nichole Nara      | France  | Female |  61 |      5 | 13294.00 |    13 | 2011-05-10  | 2013-11-20 |                    69 |         2658.80 | VIP
+         1309 | AW00012308      | Margaret He       | France  | Female |  43 |      5 | 13268.00 |    14 | 2011-06-03  | 2013-11-19 |                    70 |         2653.60 | VIP
+         1132 | AW00012131      | Randall Dominguez | France  | Male   |  52 |      5 | 13265.00 |    11 | 2011-02-21  | 2013-10-10 |                   110 |         2653.00 | VIP
+         1301 | AW00012300      | Adriana Gonzalez  | France  | Female |  62 |      5 | 13242.00 |    10 | 2011-05-24  | 2013-10-17 |                   103 |         2648.40 | VIP
+(5 rows)
+

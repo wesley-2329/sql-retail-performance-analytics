@@ -1,0 +1,47 @@
+  category   |   revenue   | est_gross_profit | est_margin_pct | revenue_share_pct 
+-------------+-------------+------------------+----------------+-------------------
+ Bikes       | 28316272.00 |      11109565.00 |           39.2 |             96.46
+ Accessories |   700262.00 |        439510.00 |           62.8 |              2.39
+ Clothing    |   339716.00 |        136682.00 |           40.2 |              1.16
+(3 rows)
+
+  category   |   subcategory   |   revenue   | units 
+-------------+-----------------+-------------+-------
+ Bikes       | Road Bikes      | 14519438.00 |  8068
+ Bikes       | Mountain Bikes  |  9952254.00 |  4970
+ Bikes       | Touring Bikes   |  3844580.00 |  2167
+ Accessories | Tires and Tubes |   244634.00 | 17336
+ Accessories | Helmets         |   225435.00 |  6441
+ Clothing    | Jerseys         |   173084.00 |  3334
+(6 rows)
+
+  category   | rank_in_category |        product_name        |  revenue   
+-------------+------------------+----------------------------+------------
+ Accessories |                1 | Sport-100 Helmet- Red      |   78050.00
+ Accessories |                2 | Sport-100 Helmet- Blue     |   74410.00
+ Accessories |                3 | Sport-100 Helmet- Black    |   72975.00
+ Bikes       |                1 | Mountain-200 Black- 46     | 1373454.00
+ Bikes       |                2 | Mountain-200 Black- 42     | 1363128.00
+ Bikes       |                3 | Mountain-200 Silver- 38    | 1339394.00
+ Clothing    |                1 | Women's Mountain Shorts- L |   25410.00
+ Clothing    |                2 | Women's Mountain Shorts- M |   24640.00
+ Clothing    |                3 | Long-Sleeve Logo Jersey- L |   22650.00
+(9 rows)
+
+  category   | products_never_sold 
+-------------+---------------------
+ Components  |                 127
+ Clothing    |                  15
+ Bikes       |                   9
+ Unassigned  |                   7
+ Accessories |                   7
+(5 rows)
+
+       revenue_tier       | products |   revenue   
+--------------------------+----------+-------------
+ 1. Star (>= $500k)       |       16 | 16857419.00
+ 2. Strong ($100k-$500k)  |       37 |  9852430.00
+ 3. Moderate ($10k-$100k) |       71 |  2610691.00
+ 4. Tail (< $10k)         |        6 |    35710.00
+(4 rows)
+

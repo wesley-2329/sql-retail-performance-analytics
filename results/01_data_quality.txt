@@ -1,0 +1,36 @@
+     column_checked      | null_values 
+-------------------------+-------------
+ fact_sales.order_date   |          19
+ dim_customers.birthdate |          17
+ dim_products.category   |           7
+(3 rows)
+
+ unknown_country | unknown_gender 
+-----------------+----------------
+             337 |             15
+(1 row)
+
+ sales_without_customer 
+------------------------
+                      0
+(1 row)
+
+ sales_without_product 
+-----------------------
+                     0
+(1 row)
+
+ customer_id | copies 
+-------------+--------
+(0 rows)
+
+ amount_not_qty_x_price | non_positive_values | shipped_before_ordered | due_before_shipped 
+------------------------+---------------------+------------------------+--------------------
+                      0 |                   0 |                      0 |                  0
+(1 row)
+
+ first_order | last_order | days_covered 
+-------------+------------+--------------
+ 2010-12-29  | 2014-01-28 |         1126
+(1 row)
+

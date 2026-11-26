@@ -1,0 +1,5 @@
+ total_revenue | units_sold | total_orders | buying_customers | registered_customers | avg_order_value | orders_per_customer | products_sold | products_in_catalogue 
+---------------+------------+--------------+------------------+----------------------+-----------------+---------------------+---------------+-----------------------
+   29356250.00 |      60423 |        27659 |            18484 |                18484 |         1061.36 |                1.50 |           130 |                   295
+(1 row)
+
